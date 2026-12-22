@@ -1,0 +1,49 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111;
+  border-bottom: 1px solid #333;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+input:focus {
+  outline: 2px solid #888;
+}
+
+main {
+  padding-bottom: 100px;
+}
+
+.message {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .welcome h1 {
+    font-size: 24px;
+  }
+
+  .tools button {
+    padding: 14px 8px;
+    font-size: 13px;
+  }
+}
